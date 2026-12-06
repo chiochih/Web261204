@@ -43,5 +43,8 @@ footer {
   font-size: 0.9rem;
   color: #777;
 }
-a
 
+.card h1 {
+  margin-bottom: 30px;
+  color: #3498db;
+}
